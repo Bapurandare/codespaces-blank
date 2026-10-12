@@ -1,2 +1,5 @@
+com/example/seathold/SeatControllerComprehensiveTest.class
+com/example/seathold/ErrorHandlingIntegrationTest.class
+com/example/seathold/SeatControllerIntegrationTest.class
 com/example/seathold/SeatHoldIntegrationTest.class
 com/example/seathold/AppTest.class

@@ -1,2 +1,5 @@
 /workspaces/codespaces-blank/seat-hold/src/test/java/com/example/seathold/AppTest.java
+/workspaces/codespaces-blank/seat-hold/src/test/java/com/example/seathold/ErrorHandlingIntegrationTest.java
+/workspaces/codespaces-blank/seat-hold/src/test/java/com/example/seathold/SeatControllerComprehensiveTest.java
+/workspaces/codespaces-blank/seat-hold/src/test/java/com/example/seathold/SeatControllerIntegrationTest.java
 /workspaces/codespaces-blank/seat-hold/src/test/java/com/example/seathold/SeatHoldIntegrationTest.java
