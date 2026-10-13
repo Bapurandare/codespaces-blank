@@ -1,7 +1,11 @@
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/App.java
+/workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/config/CacheConfig.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/config/DataLoader.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/config/ErrorMessages.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/controller/EventSeatController.java
+/workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/controller/HoldController.java
+/workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/dto/CreateHoldRequestDto.java
+/workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/dto/CreateHoldResponseDto.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/dto/ErrorResponseDto.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/dto/SeatDto.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/dto/SeatsResponseDto.java
@@ -13,5 +17,6 @@
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/repository/EventRepository.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/repository/HoldRepository.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/repository/SeatRepository.java
+/workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/service/HoldService.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/service/SeatService.java
 /workspaces/codespaces-blank/seat-hold/src/main/java/com/example/seathold/util/ValidationErrorBuilder.java

@@ -7,6 +7,7 @@ import com.example.seathold.entity.Seat;
 import com.example.seathold.exception.EventNotFoundException;
 import com.example.seathold.repository.EventRepository;
 import com.example.seathold.repository.SeatRepository;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 import java.time.Instant;
 import java.util.List;
@@ -22,6 +23,7 @@ public class SeatService {
         this.seatRepository = seatRepository;
     }
 
+    @Cacheable(value = "availableSeats", key = "#eventId", sync = true)
     public SeatsResponseDto getAvailableSeats(Long eventId) {
         Event event = eventRepository.findById(eventId)
             .orElseThrow(() -> new EventNotFoundException(

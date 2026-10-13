@@ -1,11 +1,9 @@
 com/example/seathold/config/DataLoader.class
-com/example/seathold/exception/EventNotFoundException.class
+com/example/seathold/config/CacheConfig.class
 com/example/seathold/repository/SeatRepository.class
-com/example/seathold/controller/EventSeatController.class
 com/example/seathold/dto/SeatDto.class
 com/example/seathold/service/SeatService.class
 com/example/seathold/repository/EventRepository.class
-com/example/seathold/App.class
 com/example/seathold/util/ValidationErrorBuilder.class
 com/example/seathold/entity/Event.class
 com/example/seathold/entity/Seat$SeatStatus.class
@@ -13,6 +11,13 @@ com/example/seathold/dto/SeatsResponseDto.class
 com/example/seathold/dto/ErrorResponseDto.class
 com/example/seathold/config/ErrorMessages.class
 com/example/seathold/repository/HoldRepository.class
+com/example/seathold/exception/EventNotFoundException.class
+com/example/seathold/controller/EventSeatController.class
+com/example/seathold/dto/CreateHoldRequestDto.class
+com/example/seathold/controller/HoldController.class
+com/example/seathold/App.class
+com/example/seathold/dto/CreateHoldResponseDto.class
+com/example/seathold/service/HoldService.class
 com/example/seathold/entity/Seat.class
 com/example/seathold/entity/Hold.class
 com/example/seathold/dto/ErrorResponseDto$FieldError.class

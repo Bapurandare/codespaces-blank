@@ -12,12 +12,17 @@ import java.util.List;
 public interface SeatRepository extends JpaRepository<Seat, Long> {
     List<Seat> findByEventId(Long eventId);
 
+    List<Seat> findByIdIn(List<Long> seatIds);
+
     @Query(value = "SELECT s.* FROM seats s WHERE s.event_id = :eventId " +
            "AND (s.status = 'AVAILABLE' " +
            "OR (s.status = 'HELD' AND s.id IN " +
            "  (SELECT s2.id FROM seats s2 JOIN holds h ON s2.hold_id = h.id " +
            "   WHERE s2.event_id = :eventId AND h.expires_at < :now)))", nativeQuery = true)
     List<Seat> findAvailableAndExpiredSeats(@Param("eventId") Long eventId, @Param("now") Instant now);
+
+    @Query(value = "SELECT s.* FROM seats s WHERE s.id IN (:seatIds) ORDER BY s.id FOR UPDATE", nativeQuery = true)
+    List<Seat> findByIdInWithLock(@Param("seatIds") List<Long> seatIds);
 }
 
 
